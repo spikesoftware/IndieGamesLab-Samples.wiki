@@ -4,7 +4,8 @@ The purpose of the project is to illustrate how a Unity game can send messages t
 
 When a message is received, then a message is shown in the console:
 
-<a href="http://azuregames.azurewebsites.net/wp-content/uploads/2016/12/unity2.png"><img class="alignnone size-full wp-image-2251" src="http://azuregames.azurewebsites.net/wp-content/uploads/2016/12/unity2.png" alt="unity2" width="407" height="365" /></a>
+![Client](https://github.com/spikesoftware/IndieGamesLab-Samples/blob/master/assests/unity2.png)
+
 <h1>EchoTester</h1>
 The Canvas object contains a script with the following implementation.
 <h2>Setting up initial configuration</h2>
